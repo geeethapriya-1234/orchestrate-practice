@@ -1,0 +1,3 @@
+# Optional offline OCR support. Tesseract OCR desktop binary must also be installed separately.
+Pillow>=10.0
+pytesseract>=0.3.10

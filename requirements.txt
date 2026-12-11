@@ -1,0 +1,2 @@
+# Dashboard dependency. Core prediction and evaluation use Python's standard library.
+streamlit>=1.35

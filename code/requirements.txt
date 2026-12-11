@@ -1,0 +1,5 @@
+# Core prediction engine uses only the Python standard library.
+streamlit>=1.35
+# Optional local OCR for missing event amounts in evidence PNGs:
+Pillow>=10.0
+pytesseract>=0.3.10
