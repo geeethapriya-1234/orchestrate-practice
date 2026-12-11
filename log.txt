@@ -86,7 +86,7 @@ parent_agent=none
 
 ## Actual local setup, tests, predictions and packaging run
 
-Timestamp: 2026-12-11T08:16:19+05:30
+Timestamp: 2026-12-12T04:55:52+05:30
 
 FinPilot publisher started.
 
@@ -149,7 +149,7 @@ test_simulation_rejects_minimum_breach (test_engine.EngineTests.test_simulation_
 test_small_end_to_end_dataset (test_pipeline.PipelineTests.test_small_end_to_end_dataset) ... ok
 
 ----------------------------------------------------------------------
-Ran 11 tests in 0.089s
+Ran 11 tests in 0.137s
 
 OK
 Processed 1/1 requests

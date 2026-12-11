@@ -1,6 +1,6 @@
 # Model and token usage report
 
-- Full-dataset run timestamp: **2026-12-11T08:15:50+05:30**
+- Full-dataset run timestamp: **2026-12-12T04:55:31+05:30**
 - Requests in dataset: **250**
 - Output rows written: **250**
 - Structural validation: **PASS**
