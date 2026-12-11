@@ -1,6 +1,6 @@
 # Evaluation report
 
-- Run timestamp: **2026-12-11T08:06:36+05:30**
+- Run timestamp: **2026-12-11T08:15:50+05:30**
 - Requests processed: **250**
 - Output rows written: **250**
 - Status distribution: `{'affordable_now': 71, 'affordable_later': 44, 'not_affordable': 66, 'affordable_with_plan': 69}`
